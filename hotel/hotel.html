@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Miranda</title>
+
+    <!-- Remix Icon -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <nav class="container navbar">
+
+            <!-- Logo -->
+            <div class="logo-text">
+                <span>HOTEL</span>
+                <span>Miranda</span>
+            </div>
+
+            <!-- Mobile Menu Icon -->
+            <button
+                class="mobile-menu-btn"
+                id="mobile-icon"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="navLinks"
+                aria-expanded="false"
+            >
+                <i class="ri-menu-line"></i>
+            </button>
+
+            <!-- Navigation -->
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#rooms">Rooms</a>
+                </li>
+
+                <li>
+                    <a href="#features">Features</a>
+                </li>
+
+                <li>
+                    <a href="#menu">Menu</a>
+                </li>
+
+                <li>
+                    <a href="#news">News</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero container" id="home">
+
+        <p class="sub-title">ABOUT US</p>
+
+        <h1>
+            The Perfect <br>
+            Base for You
+        </h1>
+
+        <button class="btn" type="button">
+            Take A Tour
+        </button>
+
+    </section>
+
+
+    <!-- ================= BOOKING ================= -->
+    <section class="booking container">
+
+        <form id="bookingForm">
+
+            <div class="form-group">
+                <label for="arrival">Arrival</label>
+
+                <input
+                    type="date"
+                    id="arrival"
+                    name="arrival"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="departure">Departure</label>
+
+                <input
+                    type="date"
+                    id="departure"
+                    name="departure"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="guests">Guests</label>
+
+                <input
+                    type="number"
+                    id="guests"
+                    name="guests"
+                    min="1"
+                    placeholder="Number of Guests"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    Check Availability
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about container" id="about">
+
+        <!-- LEFT -->
+        <div class="about-left">
+
+            <div class="about-card info">
+
+                <i class="ri-user-line"></i>
+
+                <h3>Strong Team</h3>
+
+                <p>
+                    Unlocking hospitality excellence and ensuring
+                    your perfect stay.
+                </p>
+
+            </div>
+
+
+            <div class="about-card img">
+
+                <img
+                    src="../cssimages/food4.jpg"
+                    alt="Luxury hotel room"
+                >
+
+            </div>
+
+
+            <div class="about-card img">
+
+                <img
+                    src="../cssimages/food5.jpg"
+                    alt="Hotel restaurant"
+                >
+
+            </div>
+
+
+            <div class="about-card dark">
+
+                <i class="ri-calendar-check-fill"></i>
+
+                <h3>Luxury Rooms</h3>
+
+                <p>
+                    Experience unrivaled luxury in our elegant
+                    and beautifully designed rooms.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT -->
+        <div class="about-right">
+
+            <p class="sub-title">ABOUT US</p>
+
+            <h2>
+                Discover Our <br>
+                Underground Hotel
+            </h2>
+
+            <p>
+                Welcome to a hidden realm of extraordinary accommodation,
+                where luxury, comfort, and adventure come together. Our
+                underground hotel offers an unforgettable escape from the
+                ordinary, inviting you to explore a unique subterranean
+                world filled with elegance, comfort, and exceptional
+                hospitality.
+            </p>
+
+            <button class="btn" type="button">
+                Book Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ROOMS ================= -->
+    <section class="rooms container" id="rooms">
+
+        <p class="sub-title">ROOMS</p>
+
+        <h2>Handpicked Rooms</h2>
+
+
+        <div class="room-content">
+
+            <!-- ROOM 1 -->
+            <div class="room-card">
+
+                <img
+                    src="../cssimages/room001.jpg"
+                    alt="Deluxe Suite Room"
+                >
+
+                <div class="room-card-info">
+
+                    <div class="room-detail">
+
+                        <h4>Deluxe Suite</h4>
+
+                        <p>
+                            Well-appointed rooms designed for guests
+                            who desire extra comfort and luxury.
+                        </p>
+
+                    </div>
+
+                    <div class="price">
+                        $399
+                        <span>/night</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROOM 2 -->
+            <div class="room-card">
+
+                <img
+                    src="../cssimages/htroom002.jpg"
+                    alt="Family Suite"
+                >
+
+                <div class="room-card-info">
+
+                    <div class="room-detail">
+
+                        <h4>Family Suite</h4>
+
+                        <p>
+                            Spacious accommodations featuring multiple
+                            bedrooms and a comfortable shared living area.
+                        </p>
+
+                    </div>
+
+                    <div class="price">
+                        $599
+                        <span>/night</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROOM 3 -->
+            <div class="room-card">
+
+                <img
+                    src="../cssimages/htroom003.jpg"
+                    alt="Luxury Penthouse"
+                >
+
+                <div class="room-card-info">
+
+                    <div class="room-detail">
+
+                        <h4>Luxury Penthouse</h4>
+
+                        <p>
+                            Premium accommodations located on the highest
+                            floors, offering breathtaking views and
+                            world-class amenities.
+                        </p>
+
+                    </div>
+
+                    <div class="price">
+                        $799
+                        <span>/night</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= INTRO ================= -->
+    <section class="intro">
+
+        <div class="intro-content">
+
+            <div class="wrapper">
+
+                <p class="sub-title">INTRO VIDEO</p>
+
+                <h2>
+                    Experience Our Luxury Retreat
+                </h2>
+
+                <p>
+                    Whether you're seeking a cozy and exclusive getaway
+                    or an unforgettable experience, Hotel Miranda promises
+                    the perfect blend of luxury, comfort, and exceptional
+                    hospitality. Let every stay become a memorable journey.
+                </p>
+
+                <button class="btn" type="button">
+                    Book Now
+                </button>
+
+            </div>
+
+
+            <video
+                class="video"
+                src="../cssimages/video001.mp4"
+                muted
+                loop
+                playsinline
+                controls
+            >
+                Your browser does not support the video tag.
+            </video>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FACILITIES ================= -->
+    <section class="facilities container" id="features">
+
+        <p class="sub-title">FACILITIES</p>
+
+        <h2>Core Features</h2>
+
+
+        <div class="facilities-content">
+
+            <div class="facility-card">
+                <i class="ri-thumb-up-line"></i>
+                <h4>Highly Rated</h4>
+                <p>
+                    We take pride in offering accommodations that
+                    consistently receive excellent ratings and
+                    positive guest reviews.
+                </p>
+            </div>
+
+
+            <div class="facility-card">
+                <i class="ri-time-line"></i>
+                <h4>Quiet Hours</h4>
+                <p>
+                    Enjoy a peaceful atmosphere designed to provide
+                    uninterrupted rest and relaxation throughout your stay.
+                </p>
+            </div>
+
+
+            <div class="facility-card">
+                <i class="ri-map-pin-line"></i>
+                <h4>Prime Location</h4>
+                <p>
+                    Stay in carefully selected hotels located close
+                    to major attractions, business centers,
+                    and transportation.
+                </p>
+            </div>
+
+
+            <div class="facility-card">
+                <i class="ri-close-circle-line"></i>
+                <h4>Free Cancellation</h4>
+                <p>
+                    We understand that plans can change, so we offer
+                    flexible booking options with free cancellation
+                    on selected rooms.
+                </p>
+            </div>
+
+
+            <div class="facility-card">
+                <i class="ri-wallet-line"></i>
+                <h4>Secure Payment</h4>
+                <p>
+                    Choose from a variety of secure and convenient
+                    payment methods to complete your reservation
+                    with confidence.
+                </p>
+            </div>
+
+
+            <div class="facility-card">
+                <i class="ri-coupon-line"></i>
+                <h4>Special Offers</h4>
+                <p>
+                    Discover exclusive deals and seasonal discounts
+                    for family vacations, business trips,
+                    and romantic getaways.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU ================= -->
+    <section class="menu container" id="menu">
+
+        <div class="menu-header">
+
+            <div>
+                <p class="sub-title">MENU</p>
+                <h2>Our Food Menu</h2>
+            </div>
+
+            <div class="menu-nav">
+
+                <button
+                    class="nav-btn"
+                    type="button"
+                    aria-label="Previous menu item"
+                >
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+
+                <button
+                    class="nav-btn"
+                    type="button"
+                    aria-label="Next menu item"
+                >
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="menu-content">
+
+            <ul class="menu-items">
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-1.jpg"
+                        alt="Eggs and Bacon"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Eggs &amp; Bacon</h4>
+
+                        <p>
+                            A delicious breakfast classic with a modern
+                            twist, prepared fresh every morning.
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-2.jpg"
+                        alt="Tea or Coffee"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Tea or Coffee</h4>
+
+                        <p>
+                            Enjoy a warm cup of freshly brewed tea
+                            or premium coffee to start your day.
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-3.jpg"
+                        alt="Chia Oatmeal"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Chia Oatmeal</h4>
+
+                        <p>
+                            A wholesome, nutrient-rich breakfast packed
+                            with fiber, protein, and natural goodness.
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-4.jpg"
+                        alt="Fruit Parfait"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Fruit Parfait</h4>
+
+                        <p>
+                            Layers of fresh fruits, creamy yogurt,
+                            and crunchy granola for a refreshing treat.
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-5.jpg"
+                        alt="Marmalade Selection"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Marmalade Selection</h4>
+
+                        <p>
+                            A delightful assortment of handcrafted
+                            citrus marmalades bursting with natural flavor.
+                        </p>
+
+                    </div>
+
+                </li>
+
+
+                <li class="menu-item">
+
+                    <img
+                        src="../cssimages/menu-6.jpg"
+                        alt="Cheese Plate"
+                    >
+
+                    <div class="menu-details">
+
+                        <h4>Cheese Plate</h4>
+
+                        <p>
+                            A carefully selected variety of premium cheeses,
+                            served with crackers and seasonal fruits.
+                        </p>
+
+                    </div>
+
+                </li>
+
+            </ul>
+
+
+            <div class="menu-images">
+
+                <img src="../cssimages/menu-7.jpg" alt="Breakfast Dish">
+
+                <img src="../cssimages/menu-8.jpg" alt="Chef's Special">
+
+                <img src="../cssimages/menu-9.jpg" alt="Dessert">
+
+            </div>
+
+        </div>
+
+
+        <!-- Statistics -->
+        <div class="menu-banner">
+
+            <div class="banner-card">
+                <i class="ri-file-text-line"></i>
+                <h4>84K+</h4>
+                <p>Bookings Completed</p>
+            </div>
+
+            <div class="banner-card">
+                <i class="ri-user-line"></i>
+                <h4>10M+</h4>
+                <p>Happy Guests Worldwide</p>
+            </div>
+
+            <div class="banner-card">
+                <i class="ri-restaurant-line"></i>
+                <h4>20+</h4>
+                <p>Food Categories</p>
+            </div>
+
+            <div class="banner-card">
+                <i class="ri-lightbulb-flash-line"></i>
+                <h4>100+</h4>
+                <p>Signature Recipes</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEWS ================= -->
+    <section class="news container" id="news">
+
+        <div class="section-header">
+
+            <div>
+
+                <p class="sub-title">BLOG</p>
+
+                <h2>News &amp; Articles</h2>
+
+            </div>
+
+            <div class="section-nav">
+
+                <button
+                    class="nav-btn"
+                    type="button"
+                    aria-label="Previous article"
+                >
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+
+                <button
+                    class="nav-btn"
+                    type="button"
+                    aria-label="Next article"
+                >
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="news-grid">
+
+            <article class="news-card">
+
+                <img
+                    src="../cssimages/news-1.jpg"
+                    alt="Local Culinary Experience"
+                >
+
+                <div class="news-meta">
+                    <span>25 March 2022</span>
+                    <span>By Emily</span>
+                </div>
+
+                <h4>
+                    Exploring Local Culinary Gems:
+                    A Foodie's Guide
+                </h4>
+
+                <p>
+                    Join Emily on a delicious journey through the local
+                    food scene and discover unforgettable dining
+                    experiences near Hotel Miranda.
+                </p>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <img
+                    src="../cssimages/news-3.jpg"
+                    alt="Spa and Wellness"
+                >
+
+                <div class="news-meta">
+                    <span>15 June 2022</span>
+                    <span>By David</span>
+                </div>
+
+                <h4>
+                    Balancing Mind, Body, and Soul
+                </h4>
+
+                <p>
+                    Discover luxurious spa treatments, fitness facilities,
+                    and wellness experiences designed to refresh
+                    and rejuvenate you.
+                </p>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <img
+                    src="../cssimages/news-2.jpg"
+                    alt="Outdoor Adventures"
+                >
+
+                <div class="news-meta">
+                    <span>08 August 2022</span>
+                    <span>By Sarah</span>
+                </div>
+
+                <h4>
+                    Explore Nature's Greatest Adventures
+                </h4>
+
+                <p>
+                    From hiking and cycling trails to exciting water sports,
+                    experience unforgettable outdoor adventures
+                    during your stay.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <!-- About -->
+            <div class="footer-column">
+
+                <div class="logo">
+
+                    <div class="logo-icon">H</div>
+
+                    <span>
+                        HOTEL <br>
+                        Miranda
+                    </span>
+
+                </div>
+
+                <p>
+                    Hotel Miranda offers luxury accommodation,
+                    exceptional hospitality, and unforgettable
+                    experiences for every guest who stays with us.
+                </p>
+
+
+                <ul class="social-links">
+
+                    <li>
+                        <a href="#" aria-label="YouTube">
+                            <i class="ri-youtube-fill"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" aria-label="Instagram">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" aria-label="Facebook">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Services -->
+            <div class="footer-column">
+
+                <h4>Services</h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">Online Booking</a></li>
+                    <li><a href="#">Room Customization</a></li>
+                    <li><a href="#">Virtual Tours</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Concierge Services</a></li>
+                    <li><a href="#">24/7 Customer Support</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- Contact -->
+            <div class="footer-column">
+
+                <h4>Contact Us</h4>
+
+                <ul class="contact-list">
+
+                    <li>
+
+                        <i class="ri-phone-fill"></i>
+
+                        <div>
+                            <h5>Phone</h5>
+
+                            <a href="tel:+919876543210">
+                                +91&nbsp;98765&nbsp;43210
+                            </a>
+                        </div>
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="ri-mail-line"></i>
+
+                        <div>
+                            <h5>Email</h5>
+
+                            <a href="mailto:info@hotelmiranda.com">
+                                info@hotelmiranda.com
+                            </a>
+                        </div>
+
+                    </li>
+
+
+                    <li>
+
+                        <i class="ri-map-pin-2-fill"></i>
+
+                        <div>
+                            <h5>Location</h5>
+
+                            <p>
+                                First Street, New York City
+                            </p>
+                        </div>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Hotel Miranda.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= SCROLL TOP ================= -->
+    <button
+        class="scroll-top"
+        id="scrollTop"
+        type="button"
+        aria-label="Scroll to top"
+    >
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+
