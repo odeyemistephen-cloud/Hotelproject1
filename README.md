@@ -2,9 +2,13 @@
 
 A responsive hotel website concept for presenting rooms, hospitality facilities, dining, news, and a front-end booking enquiry form.
 
-## Demo
+## Live demo
 
-A public live deployment is not currently configured. Follow the local setup below to view the project.
+[View Hotel Miranda](https://odeyemistephen-cloud.github.io/Hotelproject1/)
+
+## Preview
+
+![Hotel Miranda homepage](hotel-home.jpg)
 
 ## Features
 
@@ -48,5 +52,4 @@ This is a front-end portfolio concept. The booking form validates dates and disp
 
 - Connect booking requests to a backend service
 - Replace placeholder links and sample contact details
-- Publish a live demo and add a project screenshot
 - Review accessibility and optimize media assets
